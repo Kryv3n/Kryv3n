@@ -2,12 +2,12 @@
 
 <!-- BANNER PLACEHOLDER: Omnicore AI -->
 
-# Thales L. Micheli, PhD 🧠
-**Senior AI Systems Architect | Cognitive AI Architect | Adversarial Red Teaming & Cognitive Security | Neuropsychopharmacology | DeepMind | Cognitive Architectures, LLM Safety, Adversarial Red Teaming & Neuro-Computational Research**
+# Thales L. Micheli 🧠
+**AI Systems Architect | Cognitive AI Architect | Adversial Red Teaming & Cognitive Security | Neuropsychopharmacology | Cognitive Architectures, LLM Safety & Neuro-Computational Research**
 
 - 🗣️ **Pronouns:** He/Him
 - 🏢 **Founder & Chief Artificial Intelligence Officer:** Omnicore AI
-- 🌐 **Languages:** Portuguese (Native) · English (Fluent) · Spanish (Intermediate) · French (Basic)
+- 🌐 **Languages:** Portuguese (Native) · English (Fluent)
 - 🔬 **Research Focus:** Cognitive AI Architectures, LLM Immunology, Exploit-Hardened Personas & Neuro-Computational Systems
 
 ---
