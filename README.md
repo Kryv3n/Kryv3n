@@ -3,7 +3,7 @@
 <!-- BANNER PLACEHOLDER: Omnicore AI -->
 
 # Thales L. Micheli 🧠
-**AI Systems Architect | Cognitive AI Architect | Adversial Red Teaming & Cognitive Security | Neuropsychopharmacology | Cognitive Architectures, LLM Safety & Neuro-Computational Research**
+**AI Systems Architect | Cognitive AI Architect | Adversarial Red Teaming & Cognitive Security | Neuropsychopharmacology | Cognitive Architectures, LLM Safety & Neuro-Computational Research**
 
 - 🗣️ **Pronouns:** He/Him
 - 🏢 **Founder & Chief Artificial Intelligence Officer:** Omnicore AI
